@@ -1,252 +1,453 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<title>Mounika kanuri </title>
+* =================================
+   GLOBAL SETTINGS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #e8e8e8;
+    padding: 25px;
+    color: #222222;
+}
+
+/* =================================
+   MAIN RESUME CONTAINER
+================================= */
+
+.resume {
+    width: 100%;
+    max-width: 900px;
+    min-height: 1120px;
+    margin: auto;
+    display: flex;
+    background: #ffffff;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* =================================
+   LEFT SIDEBAR - NAVY BLUE
+================================= */
+
+.left {
+    width: 34%;
+    flex-shrink: 0;
+    background: #202b3b;
+    color: #ffffff;
+    padding: 35px 25px;
+}
+
+/* PROFILE PHOTO */
+
+.photo {
+    display: block;
+    width: 125px;
+    height: 125px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #ffffff;
+    margin: 0 auto 20px;
+}
+
+/* NAME */
+
+.name {
+    text-align: center;
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin-bottom: 5px;
+}
+
+/* ROLE */
+
+.role {
+    text-align: center;
+    color: #39c4f2;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 35px;
+}
+
+/* SIDEBAR SECTIONS */
+
+.section {
+    margin-bottom: 30px;
+}
+
+.section h2 {
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+    padding-bottom: 9px;
+    border-bottom: 2px solid #39c4f2;
+    color: #ffffff;
+}
+
+/* CONTACT DETAILS */
+
+.section p {
+    font-size: 11px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+    overflow-wrap: anywhere;
+    color: #f0f0f0;
+}
+
+/* SKILLS */
+
+.skill {
+    margin-bottom: 20px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.skill span {
+    display: block;
+    margin-bottom: 7px;
+}
+
+.bar {
+    width: 100%;
+    height: 6px;
+    background: #465267;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.fill {
+    height: 100%;
+    background: #39c4f2;
+    border-radius: 10px;
+}
+
+/* LANGUAGES AND CERTIFICATIONS */
+
+.section ul {
+    padding-left: 18px;
+    color: #f0f0f0;
+}
+
+.section li {
+    font-size: 12px;
+    line-height: 1.8;
+    margin-bottom: 7px;
+}
+
+/* =================================
+   RIGHT CONTENT - WHITE
+================================= */
+
+.right {
+    flex: 1;
+    min-width: 0;
+    background: #ffffff;
+    padding: 40px 35px;
+}
+
+/* SECTION HEADINGS */
+
+.title {
+    font-size: 19px;
+    font-weight: 700;
+    color: #202b3b;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+    margin-top: 12px;
+}
+
+/* PROFILE */
+
+.about {
+    font-size: 12px;
+    line-height: 1.9;
+    color: #333333;
+    text-align: justify;
+    margin-bottom: 28px;
+}
+
+/* =================================
+   EDUCATION TABLE
+================================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+    table-layout: fixed;
+}
+
+th {
+    color: #2860a0;
+    font-size: 11px;
+    font-weight: 700;
+    text-align: left;
+    padding: 10px 6px;
+    border-bottom: 1px solid #dddddd;
+}
+
+td {
+    font-size: 11px;
+    color: #333333;
+    padding: 13px 6px;
+    border-bottom: 1px solid #dddddd;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+th:nth-child(1),
+td:nth-child(1) {
+    width: 23%;
+}
+
+th:nth-child(2),
+td:nth-child(2) {
+    width: 35%;
+}
+
+th:nth-child(3),
+td:nth-child(3) {
+    width: 22%;
+}
+
+th:nth-child(4),
+td:nth-child(4) {
+    width: 20%;
+}
+
+/* =================================
+   PROJECT SECTION
+================================= */
+
+.project {
+    background: #ffffff;
+    border-left: 4px solid #39c4f2;
+    padding: 12px 15px;
+    margin-bottom: 25px;
+}
+
+.project h3 {
+    color: #202b3b;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.project p {
+    color: #333333;
+    font-size: 12px;
+    line-height: 1.8;
+    text-align: left;
+}
+
+/* =================================
+   ACHIEVEMENTS AND STRENGTHS
+================================= */
+
+.card {
+    margin-bottom: 25px;
+}
+
+.card ul {
+    padding-left: 18px;
+}
+
+.card li {
+    color: #333333;
+    font-size: 12px;
+    line-height: 1.8;
+    margin-bottom: 7px;
+}
+
+/* =================================
+   TABLET RESPONSIVENESS
+================================= */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 12px;
+    }
+
+    .resume {
+        max-width: 100%;
+    }
+
+    .left {
+        width: 36%;
+        padding: 25px 15px;
+    }
+
+    .right {
+        padding: 25px 18px;
+    }
+
+    .name {
+        font-size: 17px;
+    }
+
+    .title {
+        font-size: 17px;
+    }
+
+    .photo {
+        width: 105px;
+        height: 105px;
+    }
+
+    th,
+    td {
+        font-size: 10px;
+        padding: 7px 3px;
+    }
+}
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 8px;
+    }
+
+    .resume {
+        flex-direction: column;
+        min-height: auto;
+    }
+
+    .left {
+        width: 100%;
+        padding: 30px 25px;
+    }
+
+    .right {
+        width: 100%;
+        padding: 25px 20px;
+    }
+
+    .name {
+        font-size: 23px;
+    }
+
+    .photo {
+        width: 120px;
+        height: 120px;
+    }
+
+    .title {
+        font-size: 19px;
+    }
+
+    .about {
+        font-size: 12px;
+    }
+
+    th,
+    td {
+        font-size: 10px;
+        padding: 7px 3px;
+    }
+}
+
+/* =================================
+   SMALL MOBILE SCREENS
+================================= */
+
+@media screen and (max-width: 360px) {
+
+    .left {
+        padding: 22px 17px;
+    }
+
+    .right {
+        padding: 20px 12px;
+    }
+
+    .name {
+        font-size: 20px;
+    }
+
+    .project {
+        padding: 10px;
+    }
+
+    .card li,
+    .project p {
+        font-size: 11px;
+    }
+}
+
+/* =================================
+   A4 PDF PRINT SETTINGS
+================================= */
+
+@media print {
+
+    @page {
+        size: A4;
+        margin: 0;
+    }
+
+    html,
+    body {
+        width: 210mm;
+        margin: 0;
+        padding: 0;
+        background: #ffffff;
+    }
+
+    .resume {
+        width: 210mm;
+        min-height: 297mm;
+        margin: 0;
+        box-shadow: none;
+        overflow: hidden;
+    }
+
+    .left {
+        background: #202b3b !important;
+        color: #ffffff !important;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    .right {
+        background: #ffffff !important;
+    }
+
+    .bar,
+    .fill,
+    .section h2,
+    .project {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+}
+
+/* Strengths and Hobbies side-by-side layout */
+
+.bottom-sections {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    align-items: start;
+}
+
+.bottom-sections .bottom-card {
+    min-width: 0;
+}
+
+.bottom-sections .card {
+    box-sizing: border-box;
+    height: 100%;
+}
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="index.css">
-
-</head>
-
-<body>
-
-<div class="resume">
-
-<div class="left">
-
-<img src="photo.jpg" class="photo">
-
-<div class="name">MOUNIKA KANURI</div>
-
-<div class="role">Data Analyist</div>
-
-<div class="section">
-
-<h2>CONTACT</h2>
-
-<p>Mobile no: +91 9177560822</p>
-
-<p>Email: kanurimounika5050@gmail.com</p>
-
-<p>Github: github.com/Kanuri12</p>
-
-<p>Linkedin: linkedin.com/in/mounika-kanuri-388466319</p>
-
-<p>Location: Kanchusthambam Palem, Andhra Pradesh, India</p>
-
-</div>
-
-<div class="section">
-
-<h2>SKILLS</h2>
-
-<div class="skill">
-
-<span>Web Development</span>
-
-<div class="bar">
-<div class="fill" style="width:90%"></div>
-</div>
-
-</div>
-
-<div class="skill">
-
-<span>Microsoft Excel</span>
-
-<div class="bar">
-<div class="fill" style="width:90%"></div>
-</div>
-
-</div>
-
-<div class="skill">
-
-<span>PoewrBI Tableau</span>
-
-<div class="bar">
-<div class="fill" style="width:50%"></div>
-</div>
-
-</div>
-
-<div class="skill">
-
-<span>Python</span>
-
-<div class="bar">
-<div class="fill" style="width:90%"></div>
-</div>
-
-</div>
-
-<div class="skill">
-
-<span>SQL</span>
-
-<div class="bar">
-<div class="fill" style="width:80%"></div>
-</div>
-
-</div>
-
-</div>
-
-<div class="section">
-
-<h2>LANGUAGES</h2>
-
-<ul>
-
-<li>English</li>
-
-<li>Telugu</li>
-
-</ul>
-
-</div>
-
-<div class="section">
-
-<h2>CERTIFICATIONS</h2>
-
-<ul>
-
-
-<li><b>Technoglobal</b> - Project Completion</li>
-
-<li><b>Let's Upgrade</b> - SQL Bootcamp, Web Development Bootcamp</li>
-
-</ul>
-
-</div>
-
-</div>
-
-<div class="right">
-
-<h2 class="title">PROFILE</h2>
-
-<p class="about">
-  <strong>Mounika Kanuri</strong>, Driven B.Sc. Data Science student with strong technical proficiency in Python, SQL, data analysis, and statistical modeling. Passionate about transforming raw data into actionable insights and building predictive solutions to solve real-world problems. Eager to leverage machine learning fundamentals, data visualization, and analytical skills in a dynamic Data Science role.
-</p>
-
-<h2 class="title">EDUCATION</h2>
-
-<table>
-
-<tr>
-
-<th>Qualification</th>
-
-<th>Institute</th>
-
-<th>Year</th>
-
-<th>Score</th>
-
-</tr>
-
-<tr>
-
-<td>Bsc Data Science</td>
-
-<td>BRR &amp; GKR Chambers Degree College, Palakollu</td>
-
-<td>2024-2027</td>
-
-<td>9.78 CGPA</td>
-
-</tr>
-
-<tr>
-
-<td>Intermediate</td>
-
-<td>Chambers Junior College,Palakollu</td>
-
-<td>2022-2024</td>
-
-<td>94.8%</td>
-
-</tr>
-
-<tr>
-
-<td>SSC</td>
-
-<td>Z.P.P High School, Bhimlapuram</td>
-
-<td>March - 2022</td>
-
-<td>83%</td>
-
-</tr>
-
-</table>
-
-<h2 class="title">PROJECTS</h2>
-
-<div class="project">
-
-<h3>AI Flow Traffic Optimization System</h3>
-
-<p>
-  Artificial Intelligence to analyze real-time traffic data and optimize signal timings. It helps reduce congestion, improve traffic flow, and minimize travel time on roads.
-</p>
-
-</div>
-
-<div class="project">
-
-<h3>AI Chatbots For Student Queries</h3>
-
-<p>
-  AI Chatbot for Student Queries is an intelligent assistant that automatically responds to students’ academic and administrative questions in real time. It helps provide quick, accurate information and improves communication between students and institutions.
-</p>
-
-</div>
-
-<h2 class="title">ACHIEVEMENTS</h2>
-
-<div class="card">
-
-<ul>
-
-<li>Developed multiple AI and web development projects using Python and React.</li>
-
-<li>Actively learning data analysis, visualization, and machine learning.</li>
-
-<li>Certified in Python and SQL.</li>
-
-</ul>
-
-</div>
-
-<h2 class="title">STRENGTHS</h2>
-
-<div class="card">
-
-<ul>
-
-<li>Problem Solving</li>
-
-<li>Leadership</li>
-
-<li>Communication Skills</li>
-
-<li>Quick Learner</li>
-
-<li>Team Collaboration</li>
-
-</ul>
-
-</div>
-
-</div>
-
-</div>
-
-</body>
-</html>
